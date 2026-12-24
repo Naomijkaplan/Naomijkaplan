@@ -1,12 +1,10 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=rounded&color=F3DDEA&height=220&text=Naomi%20Kaplan&fontSize=54&fontColor=725481&fontAlignY=40&desc=Genetics%20%20%7C%20%20Biotechnology%20%20%7C%20%20Bioinformatics&descSize=17&descAlignY=65)
+![Naomi Kaplan](./naomi-pixel-banner.gif)
 
 ### ୨୧ exploring life through science and data ୨୧
 
 🧬 Life Sciences Student · University of Toronto
-
-![Naomi Kaplan](./naomi-pixel-banner.gif)
 
 </div>
 
