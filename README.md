@@ -1,6 +1,6 @@
 <div align="center">
 
-![Naomi Kaplan](./naomi-pixel-banner.gif)
+<img src="https://raw.githubusercontent.com/Naomijkaplan/Naomijkaplan/main/naomi-pixel-banner.gif" width="100%" alt="Naomi's pixel banner" />
 
 ### ୨୧ exploring life through science and data ୨୧
 
